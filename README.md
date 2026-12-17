@@ -21,10 +21,6 @@
   <img height="180em" src="https://github-readme-stats-k8e9.vercel.app/api/top-langs/?username=Manuelakist&layout=compact&theme=tokyonight"/>
 </p>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Manuelakist/Manuelakist/output/github-contribution-grid-snake-dark.svg?palette=github-dark" alt="GitHub Heatmap Animado" />
-</div>
-
 ---
 
 
